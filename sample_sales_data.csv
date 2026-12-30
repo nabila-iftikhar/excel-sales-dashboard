@@ -1,0 +1,241 @@
+order_id,order_date,city,category,product,quantity,unit_price,total_amount,payment_method
+ORD-1001,2025-06-13,Karachi,Electronics,Wireless Earbuds,3,4500,13500,Debit Card
+ORD-1002,2025-02-05,Faisalabad,Electronics,Wireless Earbuds,5,4500,22500,Cash on Delivery
+ORD-1003,2025-01-08,Multan,Electronics,Smart Watch,2,8500,17000,Cash on Delivery
+ORD-1004,2025-05-24,Faisalabad,Clothing,Winter Hoodie,2,4200,8400,Bank Transfer
+ORD-1005,2025-01-02,Islamabad,Clothing,Winter Hoodie,3,4200,12600,Debit Card
+ORD-1006,2025-02-25,Faisalabad,Groceries,Rice 5kg,1,1450,1450,Cash on Delivery
+ORD-1007,2025-04-02,Faisalabad,Groceries,Tea 950g,1,1150,1150,Cash on Delivery
+ORD-1008,2025-04-07,Islamabad,Electronics,Bluetooth Speaker,5,6200,31000,Debit Card
+ORD-1009,2025-06-30,Islamabad,Electronics,Wireless Earbuds,2,4500,9000,Cash on Delivery
+ORD-1010,2025-03-01,Faisalabad,Electronics,Power Bank,3,3200,9600,Bank Transfer
+ORD-1011,2025-02-11,Islamabad,Groceries,Tea 950g,2,1150,2300,Cash on Delivery
+ORD-1012,2025-06-05,Faisalabad,Clothing,Denim Jeans,2,3500,7000,Mobile Wallet
+ORD-1013,2025-03-11,Lahore,Beauty,Moisturiser,3,950,2850,Debit Card
+ORD-1014,2025-01-09,Lahore,Groceries,Sugar 5kg,3,750,2250,Debit Card
+ORD-1015,2025-05-26,Faisalabad,Groceries,Cooking Oil 3L,4,1650,6600,Mobile Wallet
+ORD-1016,2025-02-06,Multan,Groceries,Cooking Oil 3L,2,1650,3300,Bank Transfer
+ORD-1017,2025-05-30,Karachi,Home & Kitchen,Storage Boxes,3,1200,3600,Debit Card
+ORD-1018,2025-05-11,Lahore,Home & Kitchen,Non-Stick Pan,1,2400,2400,Debit Card
+ORD-1019,2025-06-10,Lahore,Clothing,Winter Hoodie,5,4200,21000,Mobile Wallet
+ORD-1020,2025-04-08,Islamabad,Beauty,Sunscreen,5,1100,5500,Cash on Delivery
+ORD-1021,2025-06-24,Lahore,Electronics,Bluetooth Speaker,3,6200,18600,Bank Transfer
+ORD-1022,2025-04-22,Islamabad,Clothing,Winter Hoodie,1,4200,4200,Debit Card
+ORD-1023,2025-05-10,Multan,Electronics,Bluetooth Speaker,5,6200,31000,Debit Card
+ORD-1024,2025-02-09,Multan,Groceries,Cooking Oil 3L,5,1650,8250,Cash on Delivery
+ORD-1025,2025-06-03,Lahore,Groceries,Sugar 5kg,1,750,750,Bank Transfer
+ORD-1026,2025-03-20,Multan,Clothing,Cotton Kurta,2,2800,5600,Cash on Delivery
+ORD-1027,2025-01-22,Karachi,Home & Kitchen,Non-Stick Pan,5,2400,12000,Debit Card
+ORD-1028,2025-06-18,Multan,Home & Kitchen,Electric Kettle,3,3900,11700,Mobile Wallet
+ORD-1029,2025-02-24,Faisalabad,Beauty,Moisturiser,3,950,2850,Bank Transfer
+ORD-1030,2025-04-23,Karachi,Beauty,Sunscreen,1,1100,1100,Debit Card
+ORD-1031,2025-01-17,Multan,Groceries,Rice 5kg,5,1450,7250,Debit Card
+ORD-1032,2025-05-31,Lahore,Clothing,Cotton Kurta,1,2800,2800,Debit Card
+ORD-1033,2025-01-18,Multan,Electronics,Bluetooth Speaker,1,6200,6200,Debit Card
+ORD-1034,2025-03-13,Karachi,Home & Kitchen,Electric Kettle,5,3900,19500,Mobile Wallet
+ORD-1035,2025-03-04,Lahore,Home & Kitchen,Storage Boxes,2,1200,2400,Cash on Delivery
+ORD-1036,2025-06-18,Faisalabad,Home & Kitchen,Dinner Set,4,6800,27200,Mobile Wallet
+ORD-1037,2025-01-14,Islamabad,Electronics,Wireless Earbuds,4,4500,18000,Cash on Delivery
+ORD-1038,2025-03-05,Faisalabad,Clothing,Denim Jeans,5,3500,17500,Debit Card
+ORD-1039,2025-04-19,Karachi,Clothing,Summer T-Shirt,4,1500,6000,Cash on Delivery
+ORD-1040,2025-04-24,Multan,Beauty,Face Wash,1,650,650,Cash on Delivery
+ORD-1041,2025-01-24,Faisalabad,Clothing,Denim Jeans,4,3500,14000,Mobile Wallet
+ORD-1042,2025-02-24,Faisalabad,Home & Kitchen,Non-Stick Pan,2,2400,4800,Cash on Delivery
+ORD-1043,2025-04-10,Faisalabad,Groceries,Sugar 5kg,3,750,2250,Mobile Wallet
+ORD-1044,2025-02-09,Lahore,Clothing,Summer T-Shirt,2,1500,3000,Cash on Delivery
+ORD-1045,2025-03-22,Faisalabad,Electronics,Wireless Earbuds,5,4500,22500,Debit Card
+ORD-1046,2025-01-15,Lahore,Beauty,Face Wash,2,650,1300,Cash on Delivery
+ORD-1047,2025-06-22,Multan,Clothing,Winter Hoodie,1,4200,4200,Debit Card
+ORD-1048,2025-05-29,Lahore,Beauty,Face Wash,5,650,3250,Mobile Wallet
+ORD-1049,2025-06-18,Karachi,Beauty,Hair Oil,3,550,1650,Bank Transfer
+ORD-1050,2025-03-03,Islamabad,Groceries,Sugar 5kg,2,750,1500,Mobile Wallet
+ORD-1051,2025-03-22,Multan,Electronics,Wireless Earbuds,4,4500,18000,Cash on Delivery
+ORD-1052,2025-01-19,Islamabad,Beauty,Moisturiser,5,950,4750,Debit Card
+ORD-1053,2025-03-31,Islamabad,Electronics,Smart Watch,3,8500,25500,Debit Card
+ORD-1054,2025-04-23,Multan,Beauty,Hair Oil,5,550,2750,Cash on Delivery
+ORD-1055,2025-06-20,Karachi,Beauty,Hair Oil,1,550,550,Bank Transfer
+ORD-1056,2025-01-30,Islamabad,Electronics,Smart Watch,3,8500,25500,Debit Card
+ORD-1057,2025-03-29,Faisalabad,Clothing,Summer T-Shirt,5,1500,7500,Bank Transfer
+ORD-1058,2025-01-14,Lahore,Electronics,Power Bank,3,3200,9600,Cash on Delivery
+ORD-1059,2025-03-27,Faisalabad,Clothing,Summer T-Shirt,2,1500,3000,Mobile Wallet
+ORD-1060,2025-05-24,Karachi,Electronics,Wireless Earbuds,1,4500,4500,Cash on Delivery
+ORD-1061,2025-04-05,Karachi,Beauty,Moisturiser,4,950,3800,Cash on Delivery
+ORD-1062,2025-03-20,Karachi,Groceries,Rice 5kg,3,1450,4350,Debit Card
+ORD-1063,2025-06-20,Faisalabad,Electronics,Bluetooth Speaker,5,6200,31000,Debit Card
+ORD-1064,2025-03-02,Lahore,Clothing,Denim Jeans,4,3500,14000,Debit Card
+ORD-1065,2025-03-27,Karachi,Home & Kitchen,Electric Kettle,3,3900,11700,Cash on Delivery
+ORD-1066,2025-04-08,Karachi,Electronics,Power Bank,2,3200,6400,Mobile Wallet
+ORD-1067,2025-03-31,Lahore,Groceries,Cooking Oil 3L,2,1650,3300,Debit Card
+ORD-1068,2025-04-13,Islamabad,Groceries,Tea 950g,1,1150,1150,Bank Transfer
+ORD-1069,2025-06-14,Islamabad,Beauty,Sunscreen,5,1100,5500,Cash on Delivery
+ORD-1070,2025-01-30,Islamabad,Groceries,Cooking Oil 3L,5,1650,8250,Cash on Delivery
+ORD-1071,2025-01-28,Islamabad,Beauty,Sunscreen,3,1100,3300,Mobile Wallet
+ORD-1072,2025-06-05,Multan,Beauty,Face Wash,4,650,2600,Debit Card
+ORD-1073,2025-03-07,Multan,Electronics,Power Bank,1,3200,3200,Debit Card
+ORD-1074,2025-04-04,Multan,Home & Kitchen,Non-Stick Pan,3,2400,7200,Bank Transfer
+ORD-1075,2025-06-19,Islamabad,Electronics,Bluetooth Speaker,5,6200,31000,Mobile Wallet
+ORD-1076,2025-03-25,Karachi,Home & Kitchen,Dinner Set,5,6800,34000,Debit Card
+ORD-1077,2025-04-18,Multan,Home & Kitchen,Electric Kettle,5,3900,19500,Bank Transfer
+ORD-1078,2025-04-14,Islamabad,Beauty,Face Wash,3,650,1950,Debit Card
+ORD-1079,2025-04-21,Faisalabad,Beauty,Hair Oil,4,550,2200,Mobile Wallet
+ORD-1080,2025-06-22,Lahore,Clothing,Winter Hoodie,2,4200,8400,Bank Transfer
+ORD-1081,2025-05-12,Karachi,Beauty,Hair Oil,1,550,550,Bank Transfer
+ORD-1082,2025-02-27,Lahore,Clothing,Denim Jeans,1,3500,3500,Debit Card
+ORD-1083,2025-05-02,Faisalabad,Beauty,Face Wash,4,650,2600,Debit Card
+ORD-1084,2025-06-28,Karachi,Home & Kitchen,Storage Boxes,4,1200,4800,Debit Card
+ORD-1085,2025-06-17,Karachi,Electronics,Wireless Earbuds,4,4500,18000,Debit Card
+ORD-1086,2025-06-28,Multan,Beauty,Sunscreen,1,1100,1100,Debit Card
+ORD-1087,2025-02-01,Multan,Home & Kitchen,Electric Kettle,4,3900,15600,Bank Transfer
+ORD-1088,2025-04-24,Faisalabad,Beauty,Sunscreen,5,1100,5500,Debit Card
+ORD-1089,2025-05-02,Islamabad,Home & Kitchen,Dinner Set,2,6800,13600,Mobile Wallet
+ORD-1090,2025-06-10,Lahore,Clothing,Summer T-Shirt,4,1500,6000,Bank Transfer
+ORD-1091,2025-03-02,Multan,Groceries,Tea 950g,3,1150,3450,Cash on Delivery
+ORD-1092,2025-02-05,Karachi,Clothing,Denim Jeans,4,3500,14000,Debit Card
+ORD-1093,2025-01-17,Multan,Home & Kitchen,Storage Boxes,3,1200,3600,Mobile Wallet
+ORD-1094,2025-04-17,Faisalabad,Electronics,Smart Watch,4,8500,34000,Cash on Delivery
+ORD-1095,2025-05-28,Islamabad,Home & Kitchen,Storage Boxes,1,1200,1200,Bank Transfer
+ORD-1096,2025-04-10,Karachi,Home & Kitchen,Electric Kettle,4,3900,15600,Bank Transfer
+ORD-1097,2025-04-22,Islamabad,Home & Kitchen,Non-Stick Pan,4,2400,9600,Mobile Wallet
+ORD-1098,2025-02-12,Multan,Home & Kitchen,Electric Kettle,5,3900,19500,Cash on Delivery
+ORD-1099,2025-04-11,Faisalabad,Beauty,Face Wash,1,650,650,Debit Card
+ORD-1100,2025-04-29,Faisalabad,Clothing,Cotton Kurta,3,2800,8400,Bank Transfer
+ORD-1101,2025-02-24,Faisalabad,Home & Kitchen,Dinner Set,3,6800,20400,Bank Transfer
+ORD-1102,2025-04-18,Lahore,Groceries,Rice 5kg,4,1450,5800,Cash on Delivery
+ORD-1103,2025-03-31,Lahore,Clothing,Cotton Kurta,1,2800,2800,Debit Card
+ORD-1104,2025-02-21,Karachi,Electronics,Smart Watch,2,8500,17000,Mobile Wallet
+ORD-1105,2025-06-21,Islamabad,Electronics,Smart Watch,4,8500,34000,Bank Transfer
+ORD-1106,2025-02-12,Islamabad,Beauty,Face Wash,2,650,1300,Cash on Delivery
+ORD-1107,2025-05-29,Faisalabad,Electronics,Bluetooth Speaker,5,6200,31000,Mobile Wallet
+ORD-1108,2025-02-20,Islamabad,Electronics,Smart Watch,1,8500,8500,Cash on Delivery
+ORD-1109,2025-05-25,Faisalabad,Electronics,Bluetooth Speaker,5,6200,31000,Bank Transfer
+ORD-1110,2025-01-18,Faisalabad,Beauty,Hair Oil,1,550,550,Mobile Wallet
+ORD-1111,2025-01-28,Karachi,Home & Kitchen,Dinner Set,4,6800,27200,Mobile Wallet
+ORD-1112,2025-02-15,Multan,Beauty,Hair Oil,5,550,2750,Mobile Wallet
+ORD-1113,2025-04-30,Karachi,Home & Kitchen,Dinner Set,3,6800,20400,Cash on Delivery
+ORD-1114,2025-03-13,Multan,Home & Kitchen,Electric Kettle,4,3900,15600,Mobile Wallet
+ORD-1115,2025-03-28,Karachi,Electronics,Power Bank,3,3200,9600,Mobile Wallet
+ORD-1116,2025-02-24,Islamabad,Groceries,Tea 950g,3,1150,3450,Bank Transfer
+ORD-1117,2025-05-23,Karachi,Electronics,Smart Watch,1,8500,8500,Mobile Wallet
+ORD-1118,2025-05-06,Faisalabad,Beauty,Moisturiser,4,950,3800,Mobile Wallet
+ORD-1119,2025-01-05,Faisalabad,Electronics,Bluetooth Speaker,2,6200,12400,Debit Card
+ORD-1120,2025-03-20,Multan,Beauty,Hair Oil,4,550,2200,Bank Transfer
+ORD-1121,2025-04-19,Faisalabad,Beauty,Hair Oil,3,550,1650,Bank Transfer
+ORD-1122,2025-03-20,Karachi,Groceries,Cooking Oil 3L,1,1650,1650,Bank Transfer
+ORD-1123,2025-01-31,Karachi,Beauty,Moisturiser,2,950,1900,Mobile Wallet
+ORD-1124,2025-03-12,Karachi,Beauty,Hair Oil,1,550,550,Bank Transfer
+ORD-1125,2025-02-28,Lahore,Groceries,Cooking Oil 3L,3,1650,4950,Debit Card
+ORD-1126,2025-03-12,Islamabad,Electronics,Wireless Earbuds,5,4500,22500,Debit Card
+ORD-1127,2025-06-13,Multan,Home & Kitchen,Non-Stick Pan,1,2400,2400,Bank Transfer
+ORD-1128,2025-05-01,Karachi,Home & Kitchen,Storage Boxes,3,1200,3600,Cash on Delivery
+ORD-1129,2025-03-06,Faisalabad,Home & Kitchen,Non-Stick Pan,1,2400,2400,Mobile Wallet
+ORD-1130,2025-01-19,Karachi,Beauty,Face Wash,2,650,1300,Bank Transfer
+ORD-1131,2025-01-22,Faisalabad,Clothing,Cotton Kurta,5,2800,14000,Debit Card
+ORD-1132,2025-05-14,Islamabad,Home & Kitchen,Storage Boxes,4,1200,4800,Mobile Wallet
+ORD-1133,2025-03-20,Lahore,Beauty,Face Wash,5,650,3250,Debit Card
+ORD-1134,2025-06-10,Karachi,Clothing,Summer T-Shirt,1,1500,1500,Debit Card
+ORD-1135,2025-02-14,Lahore,Beauty,Face Wash,2,650,1300,Mobile Wallet
+ORD-1136,2025-04-26,Lahore,Beauty,Sunscreen,3,1100,3300,Debit Card
+ORD-1137,2025-03-15,Karachi,Groceries,Sugar 5kg,1,750,750,Bank Transfer
+ORD-1138,2025-06-10,Lahore,Beauty,Moisturiser,4,950,3800,Debit Card
+ORD-1139,2025-06-15,Lahore,Clothing,Summer T-Shirt,2,1500,3000,Cash on Delivery
+ORD-1140,2025-02-12,Lahore,Groceries,Tea 950g,4,1150,4600,Mobile Wallet
+ORD-1141,2025-06-26,Multan,Groceries,Sugar 5kg,3,750,2250,Mobile Wallet
+ORD-1142,2025-04-23,Islamabad,Electronics,Wireless Earbuds,4,4500,18000,Bank Transfer
+ORD-1143,2025-01-07,Multan,Electronics,Smart Watch,5,8500,42500,Cash on Delivery
+ORD-1144,2025-06-22,Faisalabad,Groceries,Rice 5kg,2,1450,2900,Mobile Wallet
+ORD-1145,2025-03-13,Lahore,Clothing,Winter Hoodie,4,4200,16800,Mobile Wallet
+ORD-1146,2025-03-31,Lahore,Home & Kitchen,Dinner Set,3,6800,20400,Debit Card
+ORD-1147,2025-03-26,Faisalabad,Home & Kitchen,Storage Boxes,3,1200,3600,Cash on Delivery
+ORD-1148,2025-04-27,Islamabad,Electronics,Bluetooth Speaker,3,6200,18600,Cash on Delivery
+ORD-1149,2025-04-14,Faisalabad,Beauty,Face Wash,5,650,3250,Mobile Wallet
+ORD-1150,2025-01-14,Faisalabad,Clothing,Summer T-Shirt,5,1500,7500,Mobile Wallet
+ORD-1151,2025-01-14,Karachi,Clothing,Summer T-Shirt,5,1500,7500,Bank Transfer
+ORD-1152,2025-04-23,Multan,Home & Kitchen,Non-Stick Pan,1,2400,2400,Debit Card
+ORD-1153,2025-02-10,Faisalabad,Groceries,Rice 5kg,5,1450,7250,Cash on Delivery
+ORD-1154,2025-02-27,Karachi,Electronics,Power Bank,1,3200,3200,Mobile Wallet
+ORD-1155,2025-03-16,Faisalabad,Beauty,Hair Oil,4,550,2200,Mobile Wallet
+ORD-1156,2025-03-04,Karachi,Home & Kitchen,Electric Kettle,4,3900,15600,Debit Card
+ORD-1157,2025-01-18,Multan,Groceries,Sugar 5kg,3,750,2250,Bank Transfer
+ORD-1158,2025-01-01,Multan,Groceries,Tea 950g,5,1150,5750,Mobile Wallet
+ORD-1159,2025-02-08,Islamabad,Home & Kitchen,Storage Boxes,3,1200,3600,Mobile Wallet
+ORD-1160,2025-04-27,Multan,Groceries,Cooking Oil 3L,2,1650,3300,Mobile Wallet
+ORD-1161,2025-03-01,Faisalabad,Home & Kitchen,Non-Stick Pan,3,2400,7200,Mobile Wallet
+ORD-1162,2025-04-09,Karachi,Clothing,Winter Hoodie,1,4200,4200,Bank Transfer
+ORD-1163,2025-01-26,Faisalabad,Home & Kitchen,Non-Stick Pan,5,2400,12000,Cash on Delivery
+ORD-1164,2025-02-06,Faisalabad,Home & Kitchen,Electric Kettle,1,3900,3900,Bank Transfer
+ORD-1165,2025-03-28,Islamabad,Beauty,Sunscreen,1,1100,1100,Mobile Wallet
+ORD-1166,2025-03-23,Lahore,Home & Kitchen,Non-Stick Pan,5,2400,12000,Debit Card
+ORD-1167,2025-06-11,Faisalabad,Groceries,Cooking Oil 3L,1,1650,1650,Cash on Delivery
+ORD-1168,2025-06-12,Islamabad,Electronics,Power Bank,2,3200,6400,Cash on Delivery
+ORD-1169,2025-01-12,Islamabad,Groceries,Rice 5kg,3,1450,4350,Bank Transfer
+ORD-1170,2025-04-21,Faisalabad,Clothing,Denim Jeans,5,3500,17500,Debit Card
+ORD-1171,2025-02-13,Faisalabad,Clothing,Cotton Kurta,5,2800,14000,Debit Card
+ORD-1172,2025-05-08,Faisalabad,Beauty,Moisturiser,2,950,1900,Bank Transfer
+ORD-1173,2025-04-28,Islamabad,Groceries,Rice 5kg,4,1450,5800,Debit Card
+ORD-1174,2025-01-19,Islamabad,Home & Kitchen,Dinner Set,5,6800,34000,Mobile Wallet
+ORD-1175,2025-06-26,Karachi,Groceries,Sugar 5kg,3,750,2250,Mobile Wallet
+ORD-1176,2025-05-04,Multan,Electronics,Smart Watch,4,8500,34000,Bank Transfer
+ORD-1177,2025-05-28,Faisalabad,Groceries,Tea 950g,1,1150,1150,Bank Transfer
+ORD-1178,2025-01-03,Faisalabad,Beauty,Face Wash,5,650,3250,Bank Transfer
+ORD-1179,2025-02-28,Karachi,Beauty,Hair Oil,2,550,1100,Bank Transfer
+ORD-1180,2025-06-23,Islamabad,Clothing,Cotton Kurta,1,2800,2800,Mobile Wallet
+ORD-1181,2025-01-09,Lahore,Beauty,Hair Oil,2,550,1100,Bank Transfer
+ORD-1182,2025-03-25,Karachi,Home & Kitchen,Electric Kettle,2,3900,7800,Bank Transfer
+ORD-1183,2025-05-16,Islamabad,Beauty,Hair Oil,2,550,1100,Mobile Wallet
+ORD-1184,2025-03-17,Lahore,Groceries,Rice 5kg,4,1450,5800,Debit Card
+ORD-1185,2025-02-27,Faisalabad,Home & Kitchen,Dinner Set,1,6800,6800,Cash on Delivery
+ORD-1186,2025-03-09,Islamabad,Beauty,Face Wash,4,650,2600,Bank Transfer
+ORD-1187,2025-05-30,Karachi,Home & Kitchen,Dinner Set,1,6800,6800,Mobile Wallet
+ORD-1188,2025-01-07,Karachi,Beauty,Hair Oil,5,550,2750,Cash on Delivery
+ORD-1189,2025-06-12,Lahore,Home & Kitchen,Dinner Set,4,6800,27200,Debit Card
+ORD-1190,2025-01-12,Lahore,Electronics,Bluetooth Speaker,4,6200,24800,Cash on Delivery
+ORD-1191,2025-03-02,Faisalabad,Beauty,Moisturiser,4,950,3800,Bank Transfer
+ORD-1192,2025-06-21,Karachi,Beauty,Sunscreen,5,1100,5500,Mobile Wallet
+ORD-1193,2025-06-17,Faisalabad,Electronics,Power Bank,5,3200,16000,Bank Transfer
+ORD-1194,2025-01-09,Faisalabad,Groceries,Cooking Oil 3L,4,1650,6600,Debit Card
+ORD-1195,2025-04-03,Islamabad,Electronics,Bluetooth Speaker,5,6200,31000,Cash on Delivery
+ORD-1196,2025-04-12,Faisalabad,Groceries,Cooking Oil 3L,1,1650,1650,Cash on Delivery
+ORD-1197,2025-06-19,Islamabad,Clothing,Cotton Kurta,1,2800,2800,Debit Card
+ORD-1198,2025-02-02,Multan,Beauty,Moisturiser,1,950,950,Debit Card
+ORD-1199,2025-05-31,Karachi,Clothing,Denim Jeans,3,3500,10500,Cash on Delivery
+ORD-1200,2025-03-12,Islamabad,Clothing,Denim Jeans,5,3500,17500,Debit Card
+ORD-1201,2025-01-29,Islamabad,Electronics,Smart Watch,1,8500,8500,Debit Card
+ORD-1202,2025-05-31,Islamabad,Groceries,Rice 5kg,2,1450,2900,Cash on Delivery
+ORD-1203,2025-02-02,Faisalabad,Home & Kitchen,Non-Stick Pan,1,2400,2400,Mobile Wallet
+ORD-1204,2025-04-03,Multan,Beauty,Face Wash,4,650,2600,Debit Card
+ORD-1205,2025-06-07,Lahore,Electronics,Bluetooth Speaker,4,6200,24800,Cash on Delivery
+ORD-1206,2025-05-03,Faisalabad,Home & Kitchen,Storage Boxes,1,1200,1200,Mobile Wallet
+ORD-1207,2025-01-19,Karachi,Electronics,Bluetooth Speaker,5,6200,31000,Cash on Delivery
+ORD-1208,2025-02-02,Multan,Groceries,Tea 950g,4,1150,4600,Bank Transfer
+ORD-1209,2025-04-27,Lahore,Beauty,Sunscreen,1,1100,1100,Debit Card
+ORD-1210,2025-04-21,Islamabad,Home & Kitchen,Electric Kettle,4,3900,15600,Mobile Wallet
+ORD-1211,2025-04-13,Faisalabad,Home & Kitchen,Non-Stick Pan,3,2400,7200,Bank Transfer
+ORD-1212,2025-06-20,Faisalabad,Groceries,Tea 950g,2,1150,2300,Cash on Delivery
+ORD-1213,2025-01-24,Lahore,Electronics,Wireless Earbuds,4,4500,18000,Bank Transfer
+ORD-1214,2025-02-03,Multan,Beauty,Face Wash,5,650,3250,Bank Transfer
+ORD-1215,2025-06-21,Faisalabad,Electronics,Power Bank,3,3200,9600,Cash on Delivery
+ORD-1216,2025-03-15,Lahore,Beauty,Hair Oil,3,550,1650,Debit Card
+ORD-1217,2025-02-09,Islamabad,Home & Kitchen,Electric Kettle,1,3900,3900,Bank Transfer
+ORD-1218,2025-01-30,Multan,Groceries,Cooking Oil 3L,4,1650,6600,Cash on Delivery
+ORD-1219,2025-06-05,Islamabad,Groceries,Rice 5kg,2,1450,2900,Bank Transfer
+ORD-1220,2025-03-28,Karachi,Groceries,Rice 5kg,2,1450,2900,Mobile Wallet
+ORD-1221,2025-01-18,Multan,Clothing,Cotton Kurta,1,2800,2800,Debit Card
+ORD-1222,2025-04-07,Karachi,Home & Kitchen,Storage Boxes,3,1200,3600,Bank Transfer
+ORD-1223,2025-03-21,Karachi,Groceries,Rice 5kg,1,1450,1450,Debit Card
+ORD-1224,2025-06-08,Faisalabad,Electronics,Wireless Earbuds,3,4500,13500,Mobile Wallet
+ORD-1225,2025-05-05,Islamabad,Beauty,Sunscreen,4,1100,4400,Debit Card
+ORD-1226,2025-05-12,Lahore,Electronics,Bluetooth Speaker,4,6200,24800,Bank Transfer
+ORD-1227,2025-06-23,Islamabad,Beauty,Sunscreen,5,1100,5500,Cash on Delivery
+ORD-1228,2025-02-26,Karachi,Home & Kitchen,Non-Stick Pan,1,2400,2400,Bank Transfer
+ORD-1229,2025-02-24,Islamabad,Clothing,Summer T-Shirt,3,1500,4500,Cash on Delivery
+ORD-1230,2025-01-02,Karachi,Home & Kitchen,Storage Boxes,2,1200,2400,Mobile Wallet
+ORD-1231,2025-05-17,Faisalabad,Clothing,Summer T-Shirt,1,1500,1500,Cash on Delivery
+ORD-1232,2025-04-22,Islamabad,Electronics,Power Bank,1,3200,3200,Mobile Wallet
+ORD-1233,2025-05-27,Lahore,Home & Kitchen,Storage Boxes,3,1200,3600,Mobile Wallet
+ORD-1234,2025-01-06,Faisalabad,Groceries,Cooking Oil 3L,5,1650,8250,Bank Transfer
+ORD-1235,2025-01-23,Faisalabad,Home & Kitchen,Non-Stick Pan,2,2400,4800,Mobile Wallet
+ORD-1236,2025-05-15,Islamabad,Electronics,Power Bank,3,3200,9600,Debit Card
+ORD-1237,2025-03-27,Lahore,Clothing,Cotton Kurta,5,2800,14000,Debit Card
+ORD-1238,2025-03-31,Lahore,Groceries,Cooking Oil 3L,2,1650,3300,Debit Card
+ORD-1239,2025-03-07,Karachi,Clothing,Denim Jeans,5,3500,17500,Cash on Delivery
+ORD-1240,2025-02-15,Multan,Home & Kitchen,Storage Boxes,5,1200,6000,Mobile Wallet
