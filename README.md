@@ -42,3 +42,8 @@ Cities: Lahore, Karachi, Islamabad, Faisalabad, Multan · Categories: Electronic
 
 ## Author
 Nabila Iftikhar — Database & Data Analyst | Lab Instructor, Lahore, Pakistan
+
+## Files in this repository
+
+- [`Sales_Dashboard.xlsx`](https://github.com/nabila-iftikhar/excel-sales-dashboard/blob/main/Sales_Dashboard.xlsx) — ready-made Excel dashboard (KPI cards, SUMIFS/COUNTIFS summaries, charts)
+- [`sample_sales_data.csv`](https://github.com/nabila-iftikhar/excel-sales-dashboard/blob/main/sample_sales_data.csv) — 240 sample orders used by the dashboard
