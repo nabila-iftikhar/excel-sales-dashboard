@@ -1,6 +1,6 @@
-# Excel Sales Dashboard
+# Smart Sales Intelligence Dashboard
 
-A sales reporting dashboard built in Microsoft Excel from raw order data — pivot tables, SUMIFS/COUNTIFS formulas and charts that update when new data is added.
+A sales intelligence dashboard built in Microsoft Excel from raw order data — pivot tables, SUMIFS/COUNTIFS formulas, executive KPIs and trend charts that update when new data is added.
 
 > Practice / portfolio project. `sample_sales_data.csv` is sample data generated for learning (240 orders, Jan–Jun 2025).
 
